@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Post",
+  "type": "object",
+  "required": ["title", "slug", "description", "status"],
+  "properties": {
+    "title": { "type": "string" },
+    "slug": { "type": "string" },
+    "description": { "type": "string" },
+    "date": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "published"] },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "category": { "type": "string" }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "tuicms",
+  "version": "0.1.0",
+  "description": "Terminal UI Git-based CMS for static websites with Gemini AI assistance.",
+  "type": "module",
+  "bin": {
+    "tuicms": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": ["cms", "tui", "static-site", "markdown", "git", "gemini"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
