@@ -15,17 +15,17 @@ TUICMS adalah Terminal UI Git-based CMS untuk static website. Project ini diranc
 ## Instalasi development
 
 ```bash
-pnpm install
-pnpm dev dashboard
+bun install
+bun dev dashboard
 ```
 
 ## Perintah CLI
 
 ```bash
-pnpm dev dashboard
-pnpm dev list
-pnpm dev new --title "Judul Artikel" --slug "judul-artikel"
-pnpm dev git:status
+bun dev dashboard
+bun dev list
+bun dev new --title "Judul Artikel" --slug "judul-artikel"
+bun dev git:status
 ```
 
 ## Konfigurasi
