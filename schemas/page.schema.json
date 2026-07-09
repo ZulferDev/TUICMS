@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Page",
+  "type": "object",
+  "required": ["title", "slug", "description", "status"],
+  "properties": {
+    "title": { "type": "string" },
+    "slug": { "type": "string" },
+    "description": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "published"] }
+  }
+}
