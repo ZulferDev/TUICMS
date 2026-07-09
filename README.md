@@ -28,6 +28,25 @@ bun dev new --title "Judul Artikel" --slug "judul-artikel"
 bun dev git:status
 ```
 
+
+## Mode interaktif
+
+`bun dev dashboard` membuka TUI interaktif ketika dijalankan di terminal TTY. Gunakan shortcut berikut:
+
+- `d`: dashboard
+- `l` atau `e`: daftar konten
+- `g`: panel Git
+- `a` atau `c`: bantuan command AI chat
+- `r`: refresh data
+- `?`: bantuan
+- `q`: keluar
+
+Untuk output statis di script/CI, gunakan:
+
+```bash
+bun dev dashboard --static
+```
+
 ## Konfigurasi
 
 Salin file contoh konfigurasi:

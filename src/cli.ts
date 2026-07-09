@@ -4,6 +4,7 @@ import { buildContentIndex } from './content/contentIndex.js';
 import { createContentFile } from './content/contentWriter.js';
 import { getGitStatus } from './git/status.js';
 import { renderApp } from './tui/App.js';
+import { runInteractiveApp } from './tui/interactive.js';
 
 const args = process.argv.slice(2);
 const command = args[0] ?? 'dashboard';
@@ -50,7 +51,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  console.log('Usage: tuicms [dashboard|list|new|git:status]');
+  console.log('Usage: tuicms [dashboard [--static]|list|new|git:status]');
 }
 
 main().catch((error: Error) => {

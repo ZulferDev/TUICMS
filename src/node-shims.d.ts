@@ -3,6 +3,8 @@ declare const process: {
   env: Record<string, string | undefined>;
   argv: string[];
   exitCode?: number;
+  stdin: { isTTY?: boolean; setRawMode(enabled: boolean): void; resume(): void; pause(): void; setEncoding(encoding: string): void; on(event: 'data', callback: (chunk: string) => void): void; };
+  stdout: { isTTY?: boolean; write(data: string): void; };
 };
 
 declare namespace NodeJS {
