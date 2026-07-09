@@ -16,8 +16,7 @@ function readOption(name: string): string | undefined {
 
 async function main(): Promise<void> {
   if (command === 'dashboard') {
-    if (args.includes('--static')) console.log(await renderApp());
-    else await runInteractiveApp();
+    console.log(await renderApp());
     return;
   }
 
